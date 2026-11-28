@@ -2,7 +2,7 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-11-28T03:21:03.327Z",
+  "generatedAt": "2026-11-28T18:17:08.907Z",
   "days": 7,
   "events": [
     {
@@ -40,10 +40,10 @@
     {
       "venueId": "state-farm-arena",
       "name": "Atlanta Hawks vs. Indiana Pacers",
-      "date": "2026-12-03",
-      "time": "19:00",
+      "date": "2026-12-02",
+      "time": "20:00",
       "status": "scheduled",
-      "url": "https://www.ticketmaster.com/atlanta-hawks-vs-indiana-pacers-atlanta-georgia-12-03-2026/event/0E00650592595254"
+      "url": "https://www.ticketmaster.com/atlanta-hawks-vs-indiana-pacers-atlanta-georgia-12-02-2026/event/0E00650592595254"
     },
     {
       "venueId": "fox-theatre",
@@ -68,6 +68,14 @@
       "time": "20:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/lil-baby-fresh-prince-of-atlanta-atlanta-georgia-12-04-2026/event/0E006546B512E89C"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Twas the Night Before by Cirque du Soleil",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbw"
     }
   ]
 }
