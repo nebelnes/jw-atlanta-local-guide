@@ -2,7 +2,7 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-11-29T02:13:08.862Z",
+  "generatedAt": "2026-11-29T18:44:37.410Z",
   "days": 7,
   "events": [
     {
@@ -108,6 +108,22 @@
       "time": "20:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/lil-baby-fresh-prince-of-atlanta-atlanta-georgia-12-05-2026/event/0E00653CB0ACAC5D"
+    },
+    {
+      "venueId": "mercedes-benz-stadium",
+      "name": "Atlanta Falcons v Detroit Lions",
+      "date": "2026-12-06",
+      "time": "13:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/atlanta-falcons-v-detroit-lions-atlanta-georgia-12-06-2026/event/0E00647F8E206D8F"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Twas the Night Before by Cirque du Soleil",
+      "date": "2026-12-06",
+      "time": "13:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbU"
     }
   ]
 }
