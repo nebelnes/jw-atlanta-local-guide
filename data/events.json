@@ -2,7 +2,7 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-11-30T02:45:11.963Z",
+  "generatedAt": "2026-11-30T23:27:45.901Z",
   "days": 7,
   "events": [
     {
@@ -47,11 +47,11 @@
     },
     {
       "venueId": "state-farm-arena",
-      "name": "Hawks vs. Philadelphia 76ers",
+      "name": "Atlanta Hawks vs. Philadelphia 76ers",
       "date": "2026-12-04",
       "time": "19:00",
       "status": "scheduled",
-      "url": "https://www.ticketmaster.com/hawks-vs-philadelphia-76ers-atlanta-georgia-12-04-2026/event/0E006505925D525E"
+      "url": "https://www.ticketmaster.com/atlanta-hawks-vs-philadelphia-76ers-atlanta-georgia-12-04-2026/event/0E006505925D525E"
     },
     {
       "venueId": "fox-theatre",
