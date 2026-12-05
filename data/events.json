@@ -2,25 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-04T19:12:19.008Z",
+  "generatedAt": "2026-12-05T02:56:48.265Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "state-farm-arena",
-      "name": "Atlanta Hawks vs. Philadelphia 76ers",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/atlanta-hawks-vs-philadelphia-76ers-atlanta-georgia-12-04-2026/event/0E006505925D525E"
-    },
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-04",
-      "time": "19:30",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OwQ4"
-    },
     {
       "venueId": "fox-theatre",
       "name": "Twas the Night Before by Cirque du Soleil",
@@ -132,6 +116,30 @@
       "time": "19:30",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbS"
+    },
+    {
+      "venueId": "mercedes-benz-stadium",
+      "name": "2026 RED LOBSTER BAND OF THE YEAR",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/2026-red-lobster-band-of-the-atlanta-georgia-12-11-2026/event/0E006531C8202DBD"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Twas the Night Before by Cirque du Soleil",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbz"
+    },
+    {
+      "venueId": "the-tabernacle",
+      "name": "The Renaissance Orchestra - Renaissance Live!",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/the-renaissance-orchestra-renaissance-live-atlanta-georgia-12-11-2026/event/0E00650E14B0E3D1"
     }
   ]
 }
