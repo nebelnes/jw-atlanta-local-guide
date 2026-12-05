@@ -2,17 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-05T02:56:48.265Z",
+  "generatedAt": "2026-12-05T18:49:22.990Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-05",
-      "time": "12:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbw"
-    },
     {
       "venueId": "mercedes-benz-stadium",
       "name": "2026 SEC Championship Game: Georgia vs Texas",
@@ -86,6 +78,14 @@
       "url": "https://www.ticketmaster.com/lil-baby-fresh-prince-of-atlanta-atlanta-georgia-12-06-2026/event/0E006546B512E89C"
     },
     {
+      "venueId": "state-farm-arena",
+      "name": "NBA Cup Semifinals: Hawks vs Celtics",
+      "date": "2026-12-08",
+      "time": null,
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/nba-cup-semifinals-hawks-vs-celtics-atlanta-georgia-12-08-2026/event/0E00657EABC75C53"
+    },
+    {
       "venueId": "the-tabernacle",
       "name": "Pal Atlanta Presents - Guns N' Hoses",
       "date": "2026-12-09",
@@ -140,6 +140,22 @@
       "time": "20:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/the-renaissance-orchestra-renaissance-live-atlanta-georgia-12-11-2026/event/0E00650E14B0E3D1"
+    },
+    {
+      "venueId": "mercedes-benz-stadium",
+      "name": "2026 Cricket Celebration Bowl presented by Toyota",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/2026-cricket-celebration-bowl-presented-by-atlanta-georgia-12-12-2026/event/0E006530BF5231A6"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Twas the Night Before by Cirque du Soleil",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbM"
     }
   ]
 }
