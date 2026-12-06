@@ -2,49 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-05T18:49:22.990Z",
+  "generatedAt": "2026-12-06T02:25:12.059Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "mercedes-benz-stadium",
-      "name": "2026 SEC Championship Game: Georgia vs Texas",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/2026-sec-championship-game-georgia-vs-atlanta-georgia-12-05-2026/event/0E0064DDB3A2962A"
-    },
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbV"
-    },
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-05",
-      "time": "19:30",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OwQp"
-    },
-    {
-      "venueId": "the-tabernacle",
-      "name": "An Intimate Evening with Tamar & Friends",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-friends-atlanta-georgia-12-05-2026/event/0E0065240D14B240"
-    },
-    {
-      "venueId": "state-farm-arena",
-      "name": "Lil Baby: Fresh Prince of Atlanta Birthday Celebration",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/lil-baby-fresh-prince-of-atlanta-atlanta-georgia-12-05-2026/event/0E00653CB0ACAC5D"
-    },
     {
       "venueId": "mercedes-benz-stadium",
       "name": "Atlanta Falcons v Detroit Lions",
@@ -156,6 +116,30 @@
       "time": "12:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbM"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Twas the Night Before by Cirque du Soleil",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OP_Z"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Twas the Night Before by Cirque du Soleil",
+      "date": "2026-12-12",
+      "time": "19:30",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OP_v"
+    },
+    {
+      "venueId": "the-tabernacle",
+      "name": "Thievery Corporation - 30th Anniversary Tour",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/thievery-corporation-30th-anniversary-tour-atlanta-georgia-12-12-2026/event/0E00652FD529C985"
     }
   ]
 }
