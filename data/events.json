@@ -2,30 +2,14 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-06T18:45:25.716Z",
+  "generatedAt": "2026-12-07T02:38:44.400Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPby"
-    },
-    {
-      "venueId": "state-farm-arena",
-      "name": "Lil Baby: Fresh Prince of Atlanta Birthday Celebration",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "status": "rescheduled",
-      "url": "https://www.ticketmaster.com/lil-baby-fresh-prince-of-atlanta-atlanta-georgia-12-06-2026/event/0E006546B512E89C"
-    },
     {
       "venueId": "state-farm-arena",
       "name": "NBA Cup Semifinals: Hawks vs Celtics",
       "date": "2026-12-08",
-      "time": null,
+      "time": "19:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/nba-cup-semifinals-hawks-vs-celtics-atlanta-georgia-12-08-2026/event/0E00657EABC75C53"
     },
@@ -132,6 +116,22 @@
       "time": "13:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbs"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Twas the Night Before by Cirque du Soleil",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbg"
+    },
+    {
+      "venueId": "the-tabernacle",
+      "name": "The Kickback Presents HXG & Anycia",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/the-kickback-presents-hxg-anycia-atlanta-georgia-12-13-2026/event/0E0065848B1B513A"
     }
   ]
 }
