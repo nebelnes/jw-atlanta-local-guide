@@ -2,33 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-08T21:58:01.004Z",
+  "generatedAt": "2026-12-10T00:57:41.825Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "state-farm-arena",
-      "name": "NBA Cup Semifinals: Hawks vs Celtics",
-      "date": "2026-12-08",
-      "time": "19:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/nba-cup-semifinals-hawks-vs-celtics-atlanta-georgia-12-08-2026/event/0E00657EABC75C53"
-    },
-    {
-      "venueId": "the-tabernacle",
-      "name": "Pal Atlanta Presents - Guns N' Hoses",
-      "date": "2026-12-09",
-      "time": "19:30",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/pal-atlanta-presents-guns-n-hoses-atlanta-georgia-12-09-2026/event/0E006546D6255687"
-    },
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-09",
-      "time": "19:30",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-vk4"
-    },
     {
       "venueId": "state-farm-arena",
       "name": "Pentatonix: Christmas in the City Tour ",
@@ -132,6 +108,22 @@
       "time": "20:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/the-kickback-presents-hxg-anycia-atlanta-georgia-12-13-2026/event/0E0065848B1B513A"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Mrs. Doubtfire (Touring)",
+      "date": "2026-12-15",
+      "time": "19:30",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPaF"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Mrs. Doubtfire (Touring)",
+      "date": "2026-12-16",
+      "time": "19:30",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPak"
     }
   ]
 }
