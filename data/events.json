@@ -2,25 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-10T00:57:41.825Z",
+  "generatedAt": "2026-12-11T03:35:25.609Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "state-farm-arena",
-      "name": "Pentatonix: Christmas in the City Tour ",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-atlanta-georgia-12-10-2026/event/0E006505B8C284AF"
-    },
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-10",
-      "time": "19:30",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbS"
-    },
     {
       "venueId": "mercedes-benz-stadium",
       "name": "2026 RED LOBSTER BAND OF THE YEAR",
@@ -124,6 +108,14 @@
       "time": "19:30",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPak"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Mrs. Doubtfire (Touring)",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPaa"
     }
   ]
 }
