@@ -2,33 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-13T02:04:31.235Z",
+  "generatedAt": "2026-12-14T01:59:18.500Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbs"
-    },
-    {
-      "venueId": "fox-theatre",
-      "name": "Twas the Night Before by Cirque du Soleil",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPbg"
-    },
-    {
-      "venueId": "the-tabernacle",
-      "name": "The Kickback Presents HXG & Anycia",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/the-kickback-presents-hxg-anycia-atlanta-georgia-12-13-2026/event/0E0065848B1B513A"
-    },
     {
       "venueId": "fox-theatre",
       "name": "Mrs. Doubtfire (Touring)",
@@ -100,6 +76,30 @@
       "time": "20:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/penelope-road-atlanta-georgia-12-19-2026/event/0E00652AA8AFAB9B"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Mrs. Doubtfire (Touring)",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OwPs"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Mrs. Doubtfire (Touring)",
+      "date": "2026-12-20",
+      "time": "18:30",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OwPw"
+    },
+    {
+      "venueId": "state-farm-arena",
+      "name": "Atlanta Hawks vs. Oklahoma City Thunder",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/atlanta-hawks-vs-oklahoma-city-thunder-atlanta-georgia-12-20-2026/event/0E00650592665274"
     }
   ]
 }
