@@ -2,17 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-15T07:44:28.759Z",
+  "generatedAt": "2026-12-16T04:46:34.583Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "fox-theatre",
-      "name": "Mrs. Doubtfire (Touring)",
-      "date": "2026-12-15",
-      "time": "19:30",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPaF"
-    },
     {
       "venueId": "fox-theatre",
       "name": "Mrs. Doubtfire (Touring)",
@@ -100,6 +92,14 @@
       "time": "19:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/atlanta-hawks-vs-oklahoma-city-thunder-atlanta-georgia-12-20-2026/event/0E00650592665274"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Straight No Chaser",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70tu6"
     }
   ]
 }
