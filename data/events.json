@@ -2,17 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-17T16:40:37.192Z",
+  "generatedAt": "2026-12-18T00:44:06.715Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "fox-theatre",
-      "name": "Mrs. Doubtfire (Touring)",
-      "date": "2026-12-17",
-      "time": "19:30",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OPaa"
-    },
     {
       "venueId": "fox-theatre",
       "name": "Mrs. Doubtfire (Touring)",
@@ -116,6 +108,14 @@
       "time": "19:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xdqJ"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "NUTCRACKER! Magical Christmas Ballet",
+      "date": "2026-12-24",
+      "time": "13:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xdqE"
     }
   ]
 }
