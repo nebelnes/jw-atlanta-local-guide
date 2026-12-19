@@ -2,17 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-19T00:38:22.614Z",
+  "generatedAt": "2026-12-19T15:29:30.450Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "the-tabernacle",
-      "name": "Key Glock - Big5 Live!",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/key-glock-big5-live-atlanta-georgia-12-18-2026/event/0E006557C937E4ED"
-    },
     {
       "venueId": "fox-theatre",
       "name": "Mrs. Doubtfire (Touring)",
