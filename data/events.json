@@ -2,7 +2,7 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-19T19:52:34.743Z",
+  "generatedAt": "2026-12-19T23:55:18.437Z",
   "days": 7,
   "events": [
     {
@@ -92,6 +92,14 @@
       "time": "13:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xdqE"
+    },
+    {
+      "venueId": "state-farm-arena",
+      "name": "Atlanta Hawks vs. Charlotte Hornets",
+      "date": "2026-12-26",
+      "time": "15:30",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/atlanta-hawks-vs-charlotte-hornets-atlanta-georgia-12-26-2026/event/0E0065059270528E"
     }
   ]
 }
