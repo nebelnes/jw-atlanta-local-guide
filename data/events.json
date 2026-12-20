@@ -2,17 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-20T15:42:48.325Z",
+  "generatedAt": "2026-12-20T20:09:08.525Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "fox-theatre",
-      "name": "Mrs. Doubtfire (Touring)",
-      "date": "2026-12-20",
-      "time": "13:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OwPs"
-    },
     {
       "venueId": "fox-theatre",
       "name": "Mrs. Doubtfire (Touring)",
@@ -84,6 +76,14 @@
       "time": "19:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv6b9"
+    },
+    {
+      "venueId": "mercedes-benz-stadium",
+      "name": "Atlanta Falcons v Tampa Bay Buccaneers",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/atlanta-falcons-v-tampa-bay-buccaneers-atlanta-georgia-12-27-2026/event/0E00647F8E396E9E"
     }
   ]
 }
