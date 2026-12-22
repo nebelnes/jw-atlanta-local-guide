@@ -2,7 +2,7 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-21T19:50:57.924Z",
+  "generatedAt": "2026-12-22T02:43:22.997Z",
   "days": 7,
   "events": [
     {
@@ -68,6 +68,22 @@
       "time": "13:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/atlanta-falcons-v-tampa-bay-buccaneers-atlanta-georgia-12-27-2026/event/0E00647F8E396E9E"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "John Oliver",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ0Ak"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "John Oliver Live",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "status": "scheduled",
+      "url": "https://foxtheatre.evenue.net/events/OLI"
     }
   ]
 }
