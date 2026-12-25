@@ -2,17 +2,9 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-24T17:19:53.943Z",
+  "generatedAt": "2026-12-25T01:25:10.931Z",
   "days": 7,
   "events": [
-    {
-      "venueId": "fox-theatre",
-      "name": "NUTCRACKER! Magical Christmas Ballet",
-      "date": "2026-12-24",
-      "time": "13:00",
-      "status": "scheduled",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xdqE"
-    },
     {
       "venueId": "state-farm-arena",
       "name": "Atlanta Hawks vs. Charlotte Hornets",
@@ -60,6 +52,22 @@
       "time": "19:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/atlanta-hawks-vs-chicago-bulls-atlanta-georgia-12-29-2026/event/0E00650592745298"
+    },
+    {
+      "venueId": "state-farm-arena",
+      "name": "Atlanta Hawks vs. Milwaukee Bucks",
+      "date": "2026-12-31",
+      "time": "15:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/atlanta-hawks-vs-milwaukee-bucks-atlanta-georgia-12-31-2026/event/0E0065059279529F"
+    },
+    {
+      "venueId": "fox-theatre",
+      "name": "Toy Factory Project",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NrA"
     }
   ]
 }
