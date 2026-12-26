@@ -2,7 +2,7 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-25T17:15:47.972Z",
+  "generatedAt": "2026-12-26T01:17:16.612Z",
   "days": 7,
   "events": [
     {
@@ -68,6 +68,14 @@
       "time": "20:00",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NrA"
+    },
+    {
+      "venueId": "mercedes-benz-stadium",
+      "name": "Chick-fil-A Peach Bowl",
+      "date": "2027-01-01",
+      "time": "16:00",
+      "status": "scheduled",
+      "url": "https://www.ticketmaster.com/chickfila-peach-bowl-atlanta-georgia-01-01-2027/event/0E006488D249FBEE"
     }
   ]
 }
