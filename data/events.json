@@ -2,7 +2,7 @@
   "source": "Ticketmaster",
   "sourceUrl": "https://www.ticketmaster.com",
   "timeZone": "America/New_York",
-  "generatedAt": "2026-12-27T00:54:14.857Z",
+  "generatedAt": "2026-12-27T16:59:27.713Z",
   "days": 7,
   "events": [
     {
@@ -68,6 +68,14 @@
       "time": "19:30",
       "status": "scheduled",
       "url": "https://www.ticketmaster.com/atlanta-hawks-vs-dallas-mavericks-atlanta-georgia-01-02-2027/event/0E006505927D52B2"
+    },
+    {
+      "venueId": "the-tabernacle",
+      "name": "R&B ONLY LIVE - Atlanta, GA",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "status": "scheduled",
+      "url": "https://www.universe.com/events/r-b-only-live-atlanta-ga-tickets-HQTPWS?ref=ticketmaster"
     }
   ]
 }
